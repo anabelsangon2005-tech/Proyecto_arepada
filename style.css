@@ -5,6 +5,53 @@
 }
 
 /* =========================================
+   ESTILOS DE LA PÁGINA PRINCIPAL
+   ========================================= */
+
+header{
+    background-color: brown;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav {
+    padding: 30px;
+    text-align: center;
+    margin: 10px 20px;
+    font-size: 1.5rem;
+    color: rgb(193, 145, 3);
+    font-weight: bold;
+}
+
+ul{
+    list-style-type: none;
+    text-align: center;
+    padding: 10px;
+}
+
+li {
+    display: inline-block;
+    margin: 0px 20px;
+    font-size: 1.5rem;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(193, 145, 3);
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 2rem;
+    color: brown;
+    margin: 30px 10px;
+    margin-left: 30px;
+}
+
+
+
+/* =========================================
    ESTILOS DE LA PÁGINA TAKE AWAY
    ========================================= */
 .menu-link {
