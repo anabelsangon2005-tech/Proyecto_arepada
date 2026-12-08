@@ -149,6 +149,11 @@
 .form-actions button[type="reset"]:hover {
     background-color: #cbd2d9;
 }
+
+/* =========================================
+   ESTILOS DE LA PÁGINA FOOTER
+   ========================================= */
+
 footer{
     background-color: #111;
 }

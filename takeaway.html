@@ -25,7 +25,9 @@
     <main class="takeaway-container">
         
         <header class="takeaway-header">
-            <h1>TAKE AWAY ORDER</h1>
+            <h1>TAKE AWAY</h1>
+            <h2>ORDER IN THREE STEPS</h2>
+            <br>
             <p>Build your custom Venezuelan meal online and pick it up fresh at our restaurant.</p>
         </header>
 
@@ -37,90 +39,285 @@
                 
                 <div class="food-option">
                     <input type="checkbox" id="tequenos" name="food" value="tequenos">
-                    <label for="tequenos">Tequeños (5 pcs) - €3.60</label>
-                    <input type="number" name="qty_tequenos" min="1" max="10" value="1">
+                    <label for="tequenos">Tequeños (5 pcs) - €€€</label>
+                    <input type="number" name="qty_tequenos" min="0" max="10" value="1">
+                </div>
+
+                <div class="food-option">
+                    <input type="checkbox" id="tequenos" name="food" value="tequenos">
+                    <label for="tequenos">Tequeños lactose-free (5 pcs) - €€€</label>
+                    <input type="number" name="qty_tequenos" min="0" max="10" value="1">
                 </div>
 
                 <div class="food-option">
                     <input type="checkbox" id="empanada" name="food" value="empanada">
-                    <label for="empanada">Cheese Empanada - €5.60</label>
-                    <input type="number" name="qty_empanada" min="1" max="10" value="1">
+                    <label for="empanada">Cheese Empanada (3pcs) - €€€</label>
+                    <input type="number" name="qty_empanada" min="0" max="10" value="1">
                 </div>
+
+                <div class="food-option">
+                    <input type="checkbox" id="empanada" name="food" value="empanada">
+                    <label for="empanada">Cheese Empanada lactose-free (3pcs) - €€€</label>
+                    <input type="number" name="qty_empanada" min="0" max="10" value="1">
+                </div>
+
             </fieldset>
 
             <br>
 
             <!-- Bloque 2: Masa de Arepa -->
             <fieldset>
-                <legend><strong>2. Choose your Arepa Dough (100% Gluten-Free)</strong></legend>
+    <legend><strong>2. Customize your Arepas (100% Gluten-Free)</strong></legend>
 
-                <div class="food-option">
-                    <input type="radio" id="dough_traditional" name="arepa_dough" value="traditional" checked>
-                    <label for="dough_traditional">Traditional Cornmeal - €2.50</label>
-                </div>
+    <!-- AREPA 1 (Siempre visible) -->
+    <div class="arepa-box">
+        <h4>First Arepa </h4>
 
-                <div class="food-option">
-                    <input type="radio" id="dough_sweet" name="arepa_dough" value="sweet">
-                    <label for="dough_sweet">Sweet Corn - €2.50</label>
-                </div>
 
-                <div class="food-option">
-                    <input type="radio" id="dough_carrot" name="arepa_dough" value="carrot">
-                    <label for="dough_carrot">Carrot - €2.80</label>
-                </div>
-
-                <div class="food-option">
-                    <input type="radio" id="dough_sweetpotato" name="arepa_dough" value="sweet_potato">
-                    <label for="dough_sweetpotato">Sweet Potato - €2.80</label>
-                </div>
-
-                <div class="food-option">
-                    <input type="radio" id="dough_beet" name="arepa_dough" value="beet">
-                    <label for="dough_beet">Beet - €2.80</label>
-                </div>
-            </fieldset>
-
-            <br>
-
-            <!-- Bloque 3: Relleno y Bebida -->
-            <fieldset>
-                <legend><strong>3. Filling & Drink</strong></legend>
-
-                <label for="filling">Choose your filling:</label>
-                <select id="filling" name="filling">
-                    <option value="catira">La Catira (Shredded Chicken & Cheese - Lactose-free option)</option>
-                    <option value="pabellon">Pabellón (Shredded Beef, Black Beans, Plantain & Cheese)</option>
-                    <option value="reina">Reina Pepiada (Chicken & Avocado Salad)</option>
-                    <option value="domino">Dominó (Black Beans & White Cheese)</option>
+        <div class="arepa-selectors">
+            <div>
+                <label for="dough1">Dough:</label>
+                <select id="dough1" name="dough1">
+                    <option value="none">-- Select Dough --</option>
+                    <option value="traditional">Traditional Corn (€)</option>
+                    <option value="sweet">Sweet Corn (€)</option>
+                    <option value="carrot">Carrot (€)</option>
+                    <option value="sweet_potato">Sweet Potato (€)</option>
+                    <option value="beet">Beet (€)</option>
                 </select>
+            </div>
+
+            <div>
+                <label for="filling1">Filling:</label>
+                <select id="filling1" name="filling1">
+                   <option value="catira">La Catira (Shredded Chicken & Yellow Cheese - Lactose-free)</option>
+                    <option value="pabellon">Pabellón (Shredded Beef, Black Beans)</option>
+                    <option value="reina">Reina Pepiada (Chicken, Mayonesa light & Avocado)</option>
+                    <option value="llanero">Llanero cheese (firm, salty white cheese)</option>
+                    <option value="ham">Ham & cheese (lactose-free)</option>
+                    <option value="pelúa">Pelúa (shredded beef and grated cheese)</option>
+                    <option value="perico">Perico (scrambled eggs, onion, tomato & salt)</option>
+                    <option value="llanera">Llanera (roasted beef, avocado & cheese lactose-free)</option>
+                    <option value="mano">Queso de mano (soft, fresh white cheese)</option>
+                    <option value="bacalao">SPECIAL PORTUGUESE Bacalao (Lactose-free option)</option>
+                    <option value="francesinha">SPECIAL PORTUGUESE Francesinha(Eggs, meat, cheese and sauce)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="drink">Choose your favourite drink:</label>
+                <select id="drink" name="drink">
+                    <option value="none">No drink</option>
+                    <option value="Papelon">Papelón con limón (un refined cane sugar drink with lime) - €€€</option>
+                    <option value="Passion">Passion fruit juice - €€€</option>
+                    <option value="Water">Water - €€€</option>
+                    <option value="Cocacola">Cocacola - €€€</option>
+                </select>
+            </div>
+
+            <div class="qty-box">
+                <label for="qty1">Qty:</label>
+                <input type="number" id="qty1" name="qty1" min="0" max="10" value="1">
+            </div>
+        </div>
+    </div>
 
                 <br><br>
 
-                <label for="drink">Choose your drink:</label>
+
+    <!-- AREPA 2 (Desplegable en HTML puro por si quiere otra distinta) -->
+    <details class="extra-arepa">
+        <summary>+ Add a 2nd Arepa (different dough or filling)</summary>
+                <br>
+
+        <div class="arepa-box">
+            <h4>Arepa 2</h4>
+            <div class="arepa-selectors">
+                <div>
+                <label for="dough1">Dough:</label>
+                <select id="dough1" name="dough1">
+                    <option value="none">-- Select Dough --</option>
+                    <option value="traditional">Traditional Corn (€)</option>
+                    <option value="sweet">Sweet Corn (€)</option>
+                    <option value="carrot">Carrot (€)</option>
+                    <option value="sweet_potato">Sweet Potato (€)</option>
+                    <option value="beet">Beet (€)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="filling1">Filling:</label>
+                <select id="filling1" name="filling1">
+                   <option value="catira">La Catira (Shredded Chicken & Yellow Cheese - Lactose-free)</option>
+                    <option value="pabellon">Pabellón (Shredded Beef, Black Beans)</option>
+                    <option value="reina">Reina Pepiada (Chicken, Mayonesa light & Avocado)</option>
+                    <option value="llanero">Llanero cheese (firm, salty white cheese)</option>
+                    <option value="ham">Ham & cheese (lactose-free)</option>
+                    <option value="pelúa">Pelúa (shredded beef and grated cheese)</option>
+                    <option value="perico">Perico (scrambled eggs, onion, tomato & salt)</option>
+                    <option value="llanera">Llanera (roasted beef, avocado & cheese lactose-free)</option>
+                    <option value="mano">Queso de mano (soft, fresh white cheese)</option>
+                    <option value="bacalao">SPECIAL PORTUGUESE Bacalao (Lactose-free option)</option>
+                    <option value="francesinha">SPECIAL PORTUGUESE Francesinha(Eggs, meat, cheese and sauce)</option>
+                </select>
+            </div>
+
+             <div>
+                <label for="drink">Choose your favourite drink:</label>
                 <select id="drink" name="drink">
                     <option value="none">No drink</option>
-                    <option value="iced_tea">Iced Tea - €1.35</option>
-                    <option value="herbal_tea">Herbal Tea - €1.20</option>
-                    <option value="hot_chocolate">Hot Chocolate - €2.00</option>
+                    <option value="Papelon">Papelón con limón (un refined cane sugar drink with lime) - €€€</option>
+                    <option value="Passion">Passion fruit juice - €€€</option>
+                    <option value="Water">Water - €€€</option>
+                    <option value="Cocacola">Cocacola - €€€</option>
                 </select>
-            </fieldset>
+            </div>
 
+                <div class="qty-box">
+                    <label for="qty2">Qty:</label>
+                    <input type="number" id="qty2" name="qty2" min="0" max="10" value="0">
+                </div>
+            </div>
+        </div>
+    </details>
+
+    <br>
+
+    
+    <!-- AREPA 3 (Desplegable opcional) -->
+    <details class="extra-arepa">
+        <summary>+ Add a 3rd Arepa (different dough or filling)</summary>
+                <br>
+
+        <div class="arepa-box">
+            <h4>Arepa 3</h4>
+            <div class="arepa-selectors">
+                <div>
+                <label for="dough1">Dough:</label>
+                <select id="dough1" name="dough1">
+                    <option value="none">-- Select Dough --</option>
+                    <option value="traditional">Traditional Corn (€)</option>
+                    <option value="sweet">Sweet Corn (€)</option>
+                    <option value="carrot">Carrot (€)</option>
+                    <option value="sweet_potato">Sweet Potato (€)</option>
+                    <option value="beet">Beet (€)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="filling1">Filling:</label>
+                <select id="filling1" name="filling1">
+                   <option value="catira">La Catira (Shredded Chicken & Yellow Cheese - Lactose-free)</option>
+                    <option value="pabellon">Pabellón (Shredded Beef, Black Beans)</option>
+                    <option value="reina">Reina Pepiada (Chicken, Mayonesa light & Avocado)</option>
+                    <option value="llanero">Llanero cheese (firm, salty white cheese)</option>
+                    <option value="ham">Ham & cheese (lactose-free)</option>
+                    <option value="pelúa">Pelúa (shredded beef and grated cheese)</option>
+                    <option value="perico">Perico (scrambled eggs, onion, tomato & salt)</option>
+                    <option value="llanera">Llanera (roasted beef, avocado & cheese lactose-free)</option>
+                    <option value="mano">Queso de mano (soft, fresh white cheese)</option>
+                    <option value="bacalao">SPECIAL PORTUGUESE Bacalao (Lactose-free option)</option>
+                    <option value="francesinha">SPECIAL PORTUGUESE Francesinha(Eggs, meat, cheese and sauce)</option>
+                </select>
+            </div>
+
+             <div>
+                <label for="drink">Choose your favourite drink:</label>
+                <select id="drink" name="drink">
+                    <option value="none">No drink</option>
+                    <option value="Papelon">Papelón con limón (un refined cane sugar drink with lime) - €€€</option>
+                    <option value="Passion">Passion fruit juice - €€€</option>
+                    <option value="Water">Water - €€€</option>
+                    <option value="Cocacola">Cocacola - €€€</option>
+                </select>
+            </div>
+
+                <div class="qty-box">
+                    <label for="qty3">Qty:</label>
+                    <input type="number" id="qty3" name="qty3" min="0" max="10" value="0">
+                </div>
+            </div>
+        </div>
+    </details>
+
+    <br>
+    <!-- AREPA 4 (Desplegable opcional) -->
+    <details class="extra-arepa">
+        <summary>+ Add a 4th Arepa (different dough or filling)</summary>
+                <br>
+
+        <div class="arepa-box">
+            <h4>Arepa 4</h4>
+            <div class="arepa-selectors">
+                <div>
+                <label for="dough1">Dough:</label>
+                <select id="dough1" name="dough1">
+                    <option value="none">-- Select Dough --</option>
+                    <option value="traditional">Traditional Corn (€)</option>
+                    <option value="sweet">Sweet Corn (€)</option>
+                    <option value="carrot">Carrot (€)</option>
+                    <option value="sweet_potato">Sweet Potato (€)</option>
+                    <option value="beet">Beet (€)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="filling1">Filling:</label>
+                <select id="filling1" name="filling1">
+                   <option value="catira">La Catira (Shredded Chicken & Yellow Cheese - Lactose-free)</option>
+                    <option value="pabellon">Pabellón (Shredded Beef, Black Beans)</option>
+                    <option value="reina">Reina Pepiada (Chicken, Mayonesa light & Avocado)</option>
+                    <option value="llanero">Llanero cheese (firm, salty white cheese)</option>
+                    <option value="ham">Ham & cheese (lactose-free)</option>
+                    <option value="pelúa">Pelúa (shredded beef and grated cheese)</option>
+                    <option value="perico">Perico (scrambled eggs, onion, tomato & salt)</option>
+                    <option value="llanera">Llanera (roasted beef, avocado & cheese lactose-free)</option>
+                    <option value="mano">Queso de mano (soft, fresh white cheese)</option>
+                    <option value="bacalao">SPECIAL PORTUGUESE Bacalao (Lactose-free option)</option>
+                    <option value="francesinha">SPECIAL PORTUGUESE Francesinha(Eggs, meat, cheese and sauce)</option>
+                </select>
+            </div>
+
+             <div>
+                <label for="drink">Choose your favourite drink:</label>
+                <select id="drink" name="drink">
+                    <option value="none">No drink</option>
+                    <option value="Papelon">Papelón con limón (un refined cane sugar drink with lime) - €€€</option>
+                    <option value="Passion">Passion fruit juice - €€€</option>
+                    <option value="Water">Water - €€€</option>
+                    <option value="Cocacola">Cocacola - €€€</option>
+                </select>
+            </div>
+
+                <div class="qty-box">
+                    <label for="qty3">Qty:</label>
+                    <input type="number" id="qty3" name="qty3" min="0" max="10" value="0">
+                </div>
+            </div>
+        </div>
+    </details>
+</fieldset>
+            <br>
+</fieldset>
             <br>
 
-            <!-- Bloque 4: Datos de recogida -->
-            <fieldset>
-                <legend><strong>4. Customer & Pick-up Information</strong></legend>
+            
 
-                <label for="name">Full Name:</label><br>
+            
+            <!-- Bloque 3: Datos de recogida -->
+            <fieldset>
+                <legend><strong>3. Customer & Pick-up Information</strong></legend>
+
+                <label for="name">Your Name:</label><br>
                 <input type="text" id="name" name="name" required><br><br>
 
-                <label for="phone">Phone Number:</label><br>
+                <label for="phone">Your phone Number:</label><br>
                 <input type="tel" id="phone" name="phone" required><br><br>
 
                 <label for="time">Pick-up Time:</label><br>
                 <input type="time" id="time" name="time" required><br><br>
 
-                <label for="notes">Dietary Notes (Gluten-free / Lactose-free):</label><br>
+                <label for="notes">Dietary Notes:</label><br>
                 <textarea id="notes" name="notes" rows="3" cols="35"></textarea>
             </fieldset>
 
