@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Away - AREPADA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra de navegación (conectada a Arepada.html) -->
+    <nav>
+        <ul>
+            <li><a href="Arepada.html">Home</a></li>
+            <li><a href="Arepada.html#about">About Us</a></li>
+            <li><a href="Arepada.html#menu">Menu</a></li>
+            <li><a href="Arepada.html#healthy">Healthy</a></li>
+            <li><a href="takeaway.html">TAKE AWAY</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal de Take Away -->
+    <main class="takeaway-container">
+        
+        <header class="takeaway-header">
+            <h1>TAKE AWAY ORDER</h1>
+            <p>Build your custom Venezuelan meal online and pick it up fresh at our restaurant.</p>
+        </header>
+
+        <form action="#" method="post" class="takeaway-form">
+
+            <!-- Bloque 1: Entrantes -->
+            <fieldset>
+                <legend><strong>1. Starters</strong></legend>
+                
+                <div class="food-option">
+                    <input type="checkbox" id="tequenos" name="food" value="tequenos">
+                    <label for="tequenos">Tequeños (5 pcs) - €3.60</label>
+                    <input type="number" name="qty_tequenos" min="1" max="10" value="1">
+                </div>
+
+                <div class="food-option">
+                    <input type="checkbox" id="empanada" name="food" value="empanada">
+                    <label for="empanada">Cheese Empanada - €5.60</label>
+                    <input type="number" name="qty_empanada" min="1" max="10" value="1">
+                </div>
+            </fieldset>
+
+            <br>
+
+            <!-- Bloque 2: Masa de Arepa -->
+            <fieldset>
+                <legend><strong>2. Choose your Arepa Dough (100% Gluten-Free)</strong></legend>
+
+                <div class="food-option">
+                    <input type="radio" id="dough_traditional" name="arepa_dough" value="traditional" checked>
+                    <label for="dough_traditional">Traditional Cornmeal - €2.50</label>
+                </div>
+
+                <div class="food-option">
+                    <input type="radio" id="dough_sweet" name="arepa_dough" value="sweet">
+                    <label for="dough_sweet">Sweet Corn - €2.50</label>
+                </div>
+
+                <div class="food-option">
+                    <input type="radio" id="dough_carrot" name="arepa_dough" value="carrot">
+                    <label for="dough_carrot">Carrot - €2.80</label>
+                </div>
+
+                <div class="food-option">
+                    <input type="radio" id="dough_sweetpotato" name="arepa_dough" value="sweet_potato">
+                    <label for="dough_sweetpotato">Sweet Potato - €2.80</label>
+                </div>
+
+                <div class="food-option">
+                    <input type="radio" id="dough_beet" name="arepa_dough" value="beet">
+                    <label for="dough_beet">Beet - €2.80</label>
+                </div>
+            </fieldset>
+
+            <br>
+
+            <!-- Bloque 3: Relleno y Bebida -->
+            <fieldset>
+                <legend><strong>3. Filling & Drink</strong></legend>
+
+                <label for="filling">Choose your filling:</label>
+                <select id="filling" name="filling">
+                    <option value="catira">La Catira (Shredded Chicken & Cheese - Lactose-free option)</option>
+                    <option value="pabellon">Pabellón (Shredded Beef, Black Beans, Plantain & Cheese)</option>
+                    <option value="reina">Reina Pepiada (Chicken & Avocado Salad)</option>
+                    <option value="domino">Dominó (Black Beans & White Cheese)</option>
+                </select>
+
+                <br><br>
+
+                <label for="drink">Choose your drink:</label>
+                <select id="drink" name="drink">
+                    <option value="none">No drink</option>
+                    <option value="iced_tea">Iced Tea - €1.35</option>
+                    <option value="herbal_tea">Herbal Tea - €1.20</option>
+                    <option value="hot_chocolate">Hot Chocolate - €2.00</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <!-- Bloque 4: Datos de recogida -->
+            <fieldset>
+                <legend><strong>4. Customer & Pick-up Information</strong></legend>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" required><br><br>
+
+                <label for="time">Pick-up Time:</label><br>
+                <input type="time" id="time" name="time" required><br><br>
+
+                <label for="notes">Dietary Notes (Gluten-free / Lactose-free):</label><br>
+                <textarea id="notes" name="notes" rows="3" cols="35"></textarea>
+            </fieldset>
+
+            <br>
+
+            <div class="form-actions">
+                <button type="submit">Place Order</button>
+                <button type="reset">Clear Form</button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Footer común de tu web -->
+    <footer> 
+        <div class="footerContainer">
+            <div class="socialIcons">
+                <a href="https://www.facebook.com/arepas.coffeebar.3#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/arepas.club/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/quieroarepas?lang=en" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UCCV3Q7c40_NNg36FC9ZFtmw" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@arepaspuesmd" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <div class="footerNaw">
+                <ul>
+                    <li><a href="Arepada.html">Home</a></li>
+                    <li><a href="Arepada.html#healthy">Healthy</a></li>
+                    <li><a href="Arepada.html#menu">Menu</a></li>
+                    <li><a href="Arepada.html#reviews">More</a></li>
+                    <li><a href="takeaway.html">Take away</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerBottom">
+            <p>CopyRight &copy;2026 Design by <span class="designer">Mario, Mavi and Anabel</span></p>
+        </div>
+    </footer>
+
+</body>
+</html>
