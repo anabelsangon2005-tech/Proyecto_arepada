@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Catering - AREPADA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra de navegación común -->
+    <nav>
+        <ul>
+            <li><a href="Arepada.html">Home</a></li>
+            <li><a href="Arepada.html#about">About Us</a></li>
+            <li><a href="Arepada.html#menu">Menu</a></li>
+            <li><a href="Arepada.html#healthy">Healthy</a></li>
+            <li><a href="events.html">Events & Catering</a></li>
+            <li><a href="takeaway.html">TAKE AWAY</a></li>
+        </ul>
+    </nav>
+
+    <main class="takeaway-container">
+        
+        <header class="takeaway-header">
+            <h1>PARTIES & CATERING</h1>
+            <h2>CELEBRATE WITH VENEZUELAN FLAVOR</h2>
+            <br>
+            <p>Book our entire restaurant in Aveiro for private celebrations or order large catering trays for your party at home.</p>
+        </header>
+
+        <form action="#" method="post" class="takeaway-form">
+
+            <!-- Paso 1: Tipo de servicio -->
+            <fieldset>
+                <legend><strong>1. Choose your Celebration Type</strong></legend>
+
+                <div class="food-option">
+                    <input type="radio" id="book_venue" name="event_type" value="venue" checked>
+                    <label for="book_venue">Private Booking (Reserve our restaurant in Aveiro)</label>
+                </div>
+
+                <div class="food-option">
+                    <input type="radio" id="party_catering" name="event_type" value="catering">
+                    <label for="party_catering">Party Catering Take Away (Food trays to pick up or deliver)</label>
+                </div>
+            </fieldset>
+
+            <br>
+
+            <!-- Paso 2: Fecha y número de invitados -->
+            <fieldset>
+                <legend><strong>2. Event Details</strong></legend>
+
+                <label for="event_date">Event Date:</label><br>
+                <input type="date" id="event_date" name="event_date" required><br><br>
+
+                <label for="event_time">Start Time:</label><br>
+                <input type="time" id="event_time" name="event_time" required><br><br>
+
+                <label for="guests">Estimated Number of Guests (10 to 60 people):</label><br>
+                <input type="number" id="guests" name="guests" min="10" max="60" value="15" required><br><br>
+
+                <label for="occasion">Occasion:</label><br>
+                <select id="occasion" name="occasion">
+                    <option value="birthday">Birthday Party</option>
+                    <option value="corporate">Company / University Event</option>
+                    <option value="family">Family Gathering</option>
+                    <option value="other">Other Celebration</option>
+                </select>
+            </fieldset>
+
+            <br>
+
+            <!-- Paso 3: Bandejas y Packs de Fiesta -->
+            <fieldset>
+                <legend><strong>3. Party Packs & Catering Trays (100% Gluten-Free Options)</strong></legend>
+
+                <div class="food-option">
+                    <input type="checkbox" id="pack_tequenos" name="catering_food" value="tequenos_tray">
+                    <label for="pack_tequenos">Party Tray: 50 Mini Tequeños (Classic or Lactose-free) - €€€</label>
+                    <input type="number" name="qty_pack_tequenos" min="0" max="10" value="1">
+                </div>
+
+                <div class="food-option">
+                    <input type="checkbox" id="pack_empanadas" name="catering_food" value="empanadas_tray">
+                    <label for="pack_empanadas">Party Tray: 30 Mini Cheese & Beef Empanadas - €€€</label>
+                    <input type="number" name="qty_pack_empanadas" min="0" max="10" value="0">
+                </div>
+
+                <div class="food-option">
+                    <input type="checkbox" id="pack_arepitas" name="catering_food" value="arepitas_bar">
+                    <label for="pack_arepitas">Mini Arepas Bar (Assorted doughs & 4 fillings per person) - €€€</label>
+                    <input type="number" name="qty_pack_arepitas" min="0" max="10" value="1">
+                </div>
+
+                <div class="food-option">
+                    <input type="checkbox" id="pack_drinks" name="catering_food" value="drinks_jugs">
+                    <label for="pack_drinks">Party Pitchers: Papelón con Limón & Passion Fruit Juice (5L) - €€€</label>
+                    <input type="number" name="qty_pack_drinks" min="0" max="10" value="1">
+                </div>
+            </fieldset>
+
+            <br>
+
+            <!-- Paso 4: Datos de contacto -->
+            <fieldset>
+                <legend><strong>4. Contact Information</strong></legend>
+
+                <label for="host_name">Organizer Name:</label><br>
+                <input type="text" id="host_name" name="host_name" placeholder="e.g. Cristinsa" required><br><br>
+
+                <label for="host_email">Email Address (to send you the quote):</label><br>
+                <input type="email" id="host_email" name="host_email" placeholder="example@email.com" required><br><br>
+
+                <label for="host_phone">Phone Number:</label><br>
+                <input type="tel" id="host_phone" name="host_phone" placeholder="+351 912 345 678" required><br><br>
+
+                <label for="event_notes">Special Requests (Decoration, Allergies, Delivery Address):</label><br>
+                <textarea id="event_notes" name="event_notes" rows="3" cols="35" placeholder="Tell us about your event..."></textarea>
+            </fieldset>
+
+            <br>
+
+            <div class="form-actions">
+                <button type="submit">Request Event Quote</button>
+                <button type="reset">Clear Form</button>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Footer común -->
+    <footer> 
+        <div class="footerContainer">
+            <div class="socialIcons">
+                <a href="https://www.facebook.com/arepas.coffeebar.3#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/arepas.club/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://x.com/quieroarepas?lang=en" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UCCV3Q7c40_NNg36FC9ZFtmw" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.tiktok.com/@arepaspuesmd" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <div class="footerNaw">
+                <ul>
+                    <li><a href="Arepada.html">Home</a></li>
+                    <li><a href="Arepada.html#healthy">Healthy</a></li>
+                    <li><a href="Arepada.html#menu">Menu</a></li>
+                    <li><a href="events.html">Events & Catering</a></li>
+                    <li><a href="takeaway.html">Take away</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerBottom">
+            <p>CopyRight &copy;2026 Design by <span class="designer">Mario, Mavi and Anabel</span></p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -159,6 +159,23 @@
 .form-actions button[type="reset"]:hover {
     background-color: #cbd2d9;
 }
+.takeaway-form select,
+.takeaway-form input[type="text"],
+.takeaway-form input[type="tel"],
+.takeaway-form input[type="time"],
+.takeaway-form input[type="date"],
+.takeaway-form input[type="email"],
+.takeaway-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease;
+}
 
 /* =========================================
    ESTILOS DE LA PÁGINA FOOTER
