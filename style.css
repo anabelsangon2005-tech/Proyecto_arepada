@@ -7,7 +7,15 @@
 /* =========================================
    ESTILOS DE LA PÁGINA TAKE AWAY
    ========================================= */
+.menu-link {
+    color: #ff8c52;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
 
+.menu-link:hover {
+    color: #ff732c;
+}
 .takeaway-container {
     max-width: 750px;
     margin: 50px auto;
@@ -114,6 +122,8 @@
     justify-content: center;
     margin-top: 25px;
 }
+
+
 
 /* Botón principal (Place Order) */
 .form-actions button[type="submit"] {

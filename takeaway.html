@@ -26,7 +26,9 @@
         
         <header class="takeaway-header">
             <h1>TAKE AWAY</h1>
-            <h2>ORDER IN THREE STEPS</h2>
+            <h1>ORDER IN 4 STEPS</h1>
+            <br>
+            <h2>If you are lost... here is the <a href="" class="menu-link">menu</a></h2>
             <br>
             <p>Build your custom Venezuelan meal online and pick it up fresh at our restaurant.</p>
         </header>
@@ -116,7 +118,7 @@
             </div>
 
             <div class="qty-box">
-                <label for="qty1">Qty:</label>
+                <label for="qty1">How many?</label>
                 <input type="number" id="qty1" name="qty1" min="0" max="10" value="1">
             </div>
         </div>
@@ -174,7 +176,7 @@
             </div>
 
                 <div class="qty-box">
-                    <label for="qty2">Qty:</label>
+                    <label for="qty2">How many?</label>
                     <input type="number" id="qty2" name="qty2" min="0" max="10" value="0">
                 </div>
             </div>
@@ -233,7 +235,7 @@
             </div>
 
                 <div class="qty-box">
-                    <label for="qty3">Qty:</label>
+                    <label for="qty3">How many?</label>
                     <input type="number" id="qty3" name="qty3" min="0" max="10" value="0">
                 </div>
             </div>
@@ -290,7 +292,7 @@
             </div>
 
                 <div class="qty-box">
-                    <label for="qty3">Qty:</label>
+                    <label for="qty3">How many?</label>
                     <input type="number" id="qty3" name="qty3" min="0" max="10" value="0">
                 </div>
             </div>
@@ -301,24 +303,98 @@
 </fieldset>
             <br>
 
-            
+            <!-- Bloque 3: Datos de recogida y localización -->
+<fieldset>
+    <legend><strong>3. Customer & Location Information</strong></legend>
 
-            
-            <!-- Bloque 3: Datos de recogida -->
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="e.g. Cristina" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="e.g.+34 912 345 678" required><br><br>
+
+    <!-- Opción A: Elegir restaurante de recogida -->
+    <label for="location">Pick-up Location (Choose our restaurant):</label><br>
+    <select id="location" name="location">
+        <option value="aveiro_center">AREPADA - Aveiro City Center</option>
+        <option value="delivery">Home Delivery (Write your address below)</option>
+    </select><br><br>
+
+    <!-- Opción B: Escribir dirección si es a domicilio -->
+    <label for="address">Delivery Address (Only if you selected Home Delivery):</label><br>
+    <input type="text" id="address" name="address" placeholder="Street name, number, floor, postal code..."><br><br>
+
+    <label for="time">Pick-up / Delivery Time:</label><br>
+    <input type="time" id="time" name="time" required><br><br>
+
+    <label for="notes">Dietary Notes:</label><br>
+    <textarea id="notes" name="notes" rows="3" cols="35" placeholder="Allergies or special requests..."></textarea><br><br>
+
+    <!-- Mapa real de Google Maps en Aveiro incrustado con HTML puro -->
+    <div class="map-container">
+        <p><strong>Find our main restaurant in Aveiro:</strong></p>
+        <br>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24219.99268829642!2d-8.6656455!3d40.6405055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd23980ed5b2e78d%3A0x300ebb9eb4f8b90!2sAveiro%2C%20Portugal!5e0!3m2!1sen!2spt!4v1700000000000" 
+            width="100%" 
+            height="220" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</fieldset>
+
+<br>
+
+            <!-- Bloque 4: Método de pago -->
             <fieldset>
-                <legend><strong>3. Customer & Pick-up Information</strong></legend>
+                <legend><strong>4. Payment Method</strong></legend>
 
-                <label for="name">Your Name:</label><br>
-                <input type="text" id="name" name="name" required><br><br>
+                <div class="food-option">
+                    <input type="radio" id="pay_store" name="payment_method" value="store" checked>
+                    <label for="pay_store">Pay at the restaurant (Cash or Card upon pick-up)</label>
+                </div>
 
-                <label for="phone">Your phone Number:</label><br>
-                <input type="tel" id="phone" name="phone" required><br><br>
+                <div class="food-option">
+                    <input type="radio" id="pay_online" name="payment_method" value="online">
+                    <label for="pay_online">Pay online now (Credit / Debit Card)</label>
+                </div>
 
-                <label for="time">Pick-up Time:</label><br>
-                <input type="time" id="time" name="time" required><br><br>
+                <!-- Desplegable simple en HTML puro para datos de tarjeta si paga online -->
+                <!-- Desplegable simple en HTML puro para datos de tarjeta si paga online -->
+<details class="extra-arepa">
+    <summary>Enter Card Details (Only if paying online)</summary>
+    <div class="arepa-box">
+        <label for="card_name">Cardholder Name:</label><br>
+        <input type="text" id="card_name" name="card_name" placeholder="e.g. Cristina García"><br><br>
 
-                <label for="notes">Dietary Notes:</label><br>
-                <textarea id="notes" name="notes" rows="3" cols="35"></textarea>
+        <label for="card_number">Card Number:</label><br>
+        <input type="text" id="card_number" name="card_number" placeholder="0000 0000 0000 0000" maxlength="19"><br><br>
+
+        <div class="arepa-selectors">
+            <div>
+                <label for="card_expiry">Expiry Date:</label>
+                <input type="text" id="card_expiry" name="card_expiry" placeholder="MM/YY" maxlength="5">
+            </div>
+            <div class="qty-box">
+                <label for="card_cvv">CVV:</label>
+                <input type="text" id="card_cvv" name="card_cvv" placeholder="123" maxlength="3">
+            </div>
+        </div>
+
+        <br>
+
+        <!-- Opción para guardar tarjeta -->
+        <div class="food-option">
+            <input type="checkbox" id="save_card" name="save_card" value="yes">
+            <label for="save_card">Save card for future orders</label>
+        </div>
+
+       
+    </div>
+</details>
             </fieldset>
 
             <br>
