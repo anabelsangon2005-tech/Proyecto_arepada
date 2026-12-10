@@ -76,6 +76,94 @@ img {
     margin: 0 auto;
 }
 
+h2 {
+    font-size: 1.5rem;
+    color: #cb7a10;
+    margin: 30px 10px;
+
+}
+
+.starters{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
+.img_starters {
+    flex: 0 0 20%;
+    margin-top: 20px;
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.item_starters {
+    flex: 0 0 15%;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    background-color: brown;
+    text-align: center;
+    font-size: 15px;
+}
+
+.arepas {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
+.img_arepas {
+    flex: 0 0 20%;
+    margin-top: 20px;
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.item_arepas {
+    flex: 0 0 15%;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    background-color: #e9caac;
+    text-align: center;
+    font-size: 15px;
+}
+
+.drinks {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+}
+
+.img_drinks {
+    flex: 0 0 20%;
+    margin-top: 20px;
+    max-width: 200px;
+    max-height: 200px;
+}
+
+.item_drinks {
+    flex: 0 0 15%;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: 0.95rem;
+    background-color: #e9caac;
+    text-align: center;
+    font-size: 15px;
+}
+
 /* =========================================
    ESTILOS DE LA PÁGINA TAKE AWAY
    ========================================= */
