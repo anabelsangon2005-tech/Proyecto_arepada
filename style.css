@@ -51,7 +51,7 @@ li {
 
 a {
     text-decoration: none;
-    color: rgb(193, 145, 3);
+    color: #cb7a10;
     font-weight: bold;
 }
 
@@ -64,10 +64,18 @@ h1 {
 }
 
 main {
-    background-image: url('images_arepada/images_arepada/Venezuelan_flag.png');
     background-size: cover;
     padding: 20px;
     text-align: center;
+    background-color:#cb7a10;
+
+h1 {
+    font-size: 4rem;
+    color: rgb(255, 255, 255);
+    margin: 30px 10px;
+    margin-left: 30px;
+    text-align: center;
+}
 }
 
 img {
@@ -79,7 +87,7 @@ img {
 
 h2 {
     font-size: 2rem;
-    color: #cb7a10;
+    color: #ff9812e6;
     margin: 30px 10px;
     text-align: center;
 
@@ -87,16 +95,66 @@ h2 {
 
 h3 {
     font-size: 1.5rem;
-    color: #cb7a10;
+    color: #ff9812e6;
     margin: 30px 10px;
     text-align: center;
 }
 
 h4 {
     font-size: 1.25rem;
-    color: #cb7a10;
+    color: #ff9812e6;
     margin: 30px 10px;
     text-align: center;
+}
+
+p {
+    font-size: 1rem;
+    color: white;
+    margin: 30px 10px;
+    text-align: center;
+}
+
+/****** About Us ******/
+
+p {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1.25rem;
+    color: #cb7a10;
+    margin: 10px 10px;
+    text-align: left;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    padding: 20px;
+    line-height: 1.5;
+}
+
+.img_about {
+    flex: 0 0 10%;
+    margin-top: 20px;
+    max-width: 200px;
+    max-height: 200px;
+}
+
+/****** Menu ******/
+
+p {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1.25rem;
+    color: #cb7a10;
+    margin: 10px 10px;
+    text-align: left;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    padding: 20px;
+    line-height: 1.5;
 }
 
 .starters{
