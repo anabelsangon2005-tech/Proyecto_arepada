@@ -1373,3 +1373,69 @@ main:first-of-type a {
 main:first-of-type a:hover {
     color: #d48217 !important;
 }
+
+/* =========================================
+   EFECTO "POP" EN PRIMER PLANO SIN SOLAPAMIENTOS
+   ========================================= */
+
+/* 1. Permite sobresalir y define una capa base */
+.item_starters,
+.item_doughs,
+.item_filling,
+.item_drinks,
+.item_desserts {
+    overflow: visible !important;
+    position: relative;
+    z-index: 1;
+}
+
+/* 2. CLAVE: Sube toda la tarjeta a primer plano por encima de las vecinas */
+.item_starters:hover,
+.item_doughs:hover,
+.item_filling:hover,
+.item_drinks:hover,
+.item_desserts:hover,
+.item_starters:active,
+.item_doughs:active,
+.item_filling:active,
+.item_drinks:active,
+.item_desserts:active {
+    z-index: 9999 !important;
+}
+
+/* 3. Estilo normal de la imagen con rebote suave */
+.item_starters img,
+.item_doughs img,
+.item_filling img,
+.item_drinks img,
+.item_desserts img {
+    cursor: zoom-in;
+    position: relative;
+    z-index: 2;
+    transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.45),
+                box-shadow 0.3s ease,
+                border-color 0.3s ease !important;
+}
+
+/* 4. Aviso sutil al pasar el ratón */
+.item_starters img:hover,
+.item_doughs img:hover,
+.item_filling img:hover,
+.item_drinks img:hover,
+.item_desserts img:hover {
+    transform: scale(1.06);
+    border-color: #d48217;
+}
+
+/* 5. Al pulsar: sale limpia en primer plano sin que nada la tape */
+.item_starters img:active,
+.item_doughs img:active,
+.item_filling img:active,
+.item_drinks img:active,
+.item_desserts img:active {
+    transform: scale(1.65) translate(15px, -5px);
+    z-index: 9999;
+    border-color: #d48217;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+    cursor: zoom-out;
+}
