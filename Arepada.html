@@ -40,20 +40,44 @@
     </nav>
 </header>
 
-<!-- About Us & Hero Integrado -->
-<section id="about" class="hero-showcase">
+<!-- HERO CON VÍDEO APETITOSO A PANTALLA COMPLETA -->
+<section id="about" class="video-hero">
+    <video class="hero-bg-video" autoplay muted loop playsinline poster="images_arepada/images_arepada/about_us_our_team.jpg">
+        <source src="videos_arepada/video_arepada.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+    </video>
+
+    <!-- Capa oscura suave para que el logo y los botones destaquen -->
+    <div class="video-overlay"></div>
+
+    <!-- Contenido centrado sobre el vídeo -->
+    <div class="video-hero-content">
+        <div class="hero-badge">
+            <img src="images_arepada/images_arepada/Venezuelan_flag.png" alt="Venezuela" class="mini-flag">
+            <span>WELCOME TO</span>
+        </div>
+
+        <img src="images_arepada/images_arepada/arepada_logo_with_letters.png" alt="AREPADA" class="video-brand-logo">
+
+        <p class="video-tagline">Authentic Venezuelan Arepas, freshly grilled in Aveiro.</p>
+
+        <div class="hero-buttons">
+            <a href="#menu" class="btn-primary">Explore Menu</a>
+            <a href="takeaway.html" class="btn-secondary">Order Take Away</a>
+        </div>
+    </div>
+</section>
+
+<!-- TARJETA DE HISTORIA Y EQUIPO (DEBAJO DEL VÍDEO) -->
+<section class="hero-showcase">
     <div class="hero-grid">
-        
-        <!-- Columna Izquierda: Marca, Historia y Botones -->
         <div class="hero-content">
             <div class="hero-badge">
                 <img src="images_arepada/images_arepada/Venezuelan_flag.png" alt="Venezuela" class="mini-flag">
-                <span>WELCOME TO</span>
+                <span>OUR STORY</span>
             </div>
 
-            <img src="images_arepada/images_arepada/arepada_logo_with_letters.png" alt="AREPADA" class="hero-brand-logo">
-            
-            <p class="hero-tagline">Authentic Venezuelan flavor, crafted in Aveiro.</p>
+            <h2 class="story-title">Three Students, One Dream in Aveiro</h2>
 
             <div class="hero-story">
                 <p>
@@ -65,19 +89,16 @@
             </div>
 
             <div class="hero-buttons">
-                <a href="#menu" class="btn-primary">Explore Menu</a>
-                <a href="culture.html" class="btn-secondary">Our Culture →</a>
+                <a href="culture.html" class="btn-secondary">Discover Our Culture →</a>
             </div>
         </div>
 
-        <!-- Columna Derecha: Foto del equipo en acción -->
         <div class="hero-visual">
             <div class="team-frame">
                 <img src="images_arepada/images_arepada/about_us_our_team.jpg" alt="Our Arepada Team">
                 <span class="floating-sticker">100% Handmade in Aveiro</span>
             </div>
         </div>
-
     </div>
 </section>
 
@@ -417,6 +438,16 @@
             <p>CopyRight &copy;2026 Design by <span class="designer">Mario, Mavi and Anabel</span></p>
         </div>
 </footer>
+<!-- Nube flotante de Take Away -->
+<aside class="takeaway-cloud" aria-label="Order Take Away">
+    <a href="takeaway.html" class="cloud-link">
+        <span class="cloud-badge">Hungry?</span>
+        <div class="cloud-body">
+            <span class="cloud-title">Craving an Arepa?</span>
+            <span class="cloud-sub">Order Take Away in 4 steps →</span>
+        </div>
+    </a>
+</aside>
 </body>  
 </html>
 
