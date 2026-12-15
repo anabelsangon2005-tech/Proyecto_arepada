@@ -1358,3 +1358,98 @@ footer {
         font-size: 0.8rem;
     }
 }
+
+/* =========================================
+   DESPLEGABLE INTERACTIVO DE INGREDIENTES (<details>)
+   ========================================= */
+
+.item-info {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.ingredients-box {
+    width: 100%;
+    text-align: left;
+}
+
+.ingredients-box summary {
+    list-style: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #9e2a2b;
+    font-size: 0.92rem;
+    font-weight: 700;
+    background-color: #ffffff;
+    border: 1.5px solid #d48217;
+    padding: 5px 14px;
+    border-radius: 16px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    user-select: none;
+}
+
+.ingredients-box summary::-webkit-details-marker {
+    display: none;
+}
+
+.ingredients-box summary::after {
+    content: "▾";
+    font-size: 0.85rem;
+    transition: transform 0.25s ease;
+}
+
+.ingredients-box[open] summary {
+    background-color: #d48217;
+    color: #ffffff;
+}
+
+.ingredients-box[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.ingredients-box ul {
+    list-style: none;
+    margin: 8px 0 4px 0;
+    padding: 10px 14px;
+    background-color: #ffffff;
+    border-left: 3px solid #d48217;
+    border-radius: 0 12px 12px 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.ingredients-box ul li {
+    display: block;
+    font-size: 0.88rem;
+    color: #3d3d3d;
+    line-height: 1.45;
+    margin-bottom: 4px;
+}
+
+.ingredients-box ul li:last-child {
+    margin-bottom: 0;
+}
+
+.ingredients-box ul li::before {
+    content: "• ";
+    color: #d48217;
+    font-weight: 700;
+}
+
+.price-tag {
+    background-color: #9e2a2b !important;
+    border: none !important;
+    color: #ffffff !important;
+    font-size: 1.05rem !important;
+    font-weight: 700;
+    padding: 6px 18px !important;
+    margin: 2px 0 0 0 !important;
+    border-radius: 20px;
+    width: auto !important;
+    display: inline-block !important;
+}
